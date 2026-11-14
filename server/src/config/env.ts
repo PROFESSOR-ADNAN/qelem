@@ -36,7 +36,7 @@ const EnvSchema = z.object({
   SMTP_PORT: z.coerce.number().default(587),
   SMTP_USER: z.string().default('iam.professor.adnan@gmail.com'),
   SMTP_PASS: z.string().default('<REDACTED_SMTP_PASS>'),
-  EMAIL_FROM: z.string().default('Science Museum <iam.professor.adnan@gmail.com>'),
+  EMAIL_FROM: z.string().default('Qelem <iam.professor.adnan@gmail.com>'),
   EMAIL_DAILY_BUDGET: z.coerce.number().default(90),
 
   // SMS Notifications Gateway (AfroMessage Ethiopia)
@@ -44,7 +44,7 @@ const EnvSchema = z.object({
   SMS_API_KEY: z.string().default(
     '<REDACTED_AFROMESSAGE_API_KEY>'
   ),
-  SMS_SENDER_NAME: z.string().default('Museum App'),
+  SMS_SENDER_NAME: z.string().default('Qelem'),
 
   // Ethiopian Payment Gateway: Chapa (Telebirr / CBE Birr / Cards)
   CHAPA_SECRET_KEY: z.string().optional(),

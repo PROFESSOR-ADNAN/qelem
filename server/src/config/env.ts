@@ -35,14 +35,14 @@ const EnvSchema = z.object({
   SMTP_HOST: z.string().default('smtp.gmail.com'),
   SMTP_PORT: z.coerce.number().default(587),
   SMTP_USER: z.string().default('iam.professor.adnan@gmail.com'),
-  SMTP_PASS: z.string().default('<REDACTED_SMTP_PASS>'),
+  SMTP_PASS: z.string().default(''),
   EMAIL_FROM: z.string().default('Qelem <iam.professor.adnan@gmail.com>'),
   EMAIL_DAILY_BUDGET: z.coerce.number().default(90),
 
   // SMS Notifications Gateway (AfroMessage Ethiopia)
   SMS_API_URL: z.string().default('https://api.afromessage.com/api/send'),
   SMS_API_KEY: z.string().default(
-    '<REDACTED_AFROMESSAGE_API_KEY>'
+    ''
   ),
   SMS_SENDER_NAME: z.string().default('Qelem'),
 
